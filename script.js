@@ -1,4 +1,3 @@
-
 window.addEventListener('load', function () {
   let canv, ctx; // canvas and context : global variables (I know :( )
   let maxx, maxy; // canvas sizes (in pixels)
