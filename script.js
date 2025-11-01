@@ -1,10 +1,9 @@
 window.addEventListener('load', function () {
-  let canv, ctx; // canvas and context : global variables (I know :( )
-  let maxx, maxy; // canvas sizes (in pixels)
-
-  let radius; // hexagons radius (and side length)
-  let grid; // array of hexagons
-  let nbx, nby; // grid size (in elements, not pixels)
+  let canv, ctx; 
+  let maxx, maxy;
+  let radius; 
+  let grid;
+  let nbx, nby; 
   let orgx, orgy;
   let events;
   let dots;
