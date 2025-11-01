@@ -8,10 +8,7 @@ window.addEventListener('load', function () {
   let events;
   let dots;
   let SPEED = 0.2;
-  // for animation
   let click;
-
-  // shortcuts for Math.…
 
   const mrandom = Math.random;
   const mfloor = Math.floor;
