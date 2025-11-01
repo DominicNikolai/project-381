@@ -7,7 +7,6 @@ window.addEventListener('load', function () {
   let orgx, orgy;
   let events;
   let dots;
-
   let SPEED = 0.2;
   // for animation
   let click;
